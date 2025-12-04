@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.josephsystems.elpcl.HelloController">
+
+    <top>
+        <Label text="MENÚ DE PILAS, COLAS Y LISTAS"
+               style="-fx-font-size:24px; -fx-padding:10; -fx-font-weight:bold;"/>
+    </top>
+
+    <center>
+        <VBox spacing="15">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <HBox spacing="20">
+
+                <VBox spacing="10">
+                    <Label text="PILAS" style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+                    <Button text="Pila Ej1" onAction="#pilaEj1"/>
+                    <Button text="Pila Ej2" onAction="#pilaEj2"/>
+                    <Button text="Pila Ej3" onAction="#pilaEj3"/>
+                </VBox>
+
+                <VBox spacing="10">
+                    <Label text="COLAS" style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+                    <Button text="Cola Ej1" onAction="#colaEj1"/>
+                    <Button text="Cola Ej2" onAction="#colaEj2"/>
+                    <Button text="Cola Ej3" onAction="#colaEj3"/>
+                </VBox>
+
+                <VBox spacing="10">
+                    <Label text="LISTAS" style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+                    <Button text="Lista Ej1" onAction="#listaEj1"/>
+                    <Button text="Lista Ej2" onAction="#listaEj2"/>
+                    <Button text="Lista Ej3" onAction="#listaEj3"/>
+                </VBox>
+
+            </HBox>
+
+            <TextArea fx:id="output" prefRowCount="12" wrapText="true"/>
+        </VBox>
+    </center>
+
+</BorderPane>
